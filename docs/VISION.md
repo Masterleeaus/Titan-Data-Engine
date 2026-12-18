@@ -1,0 +1,10 @@
+# Product vision and decision history
+The October 2026 intelligence-native database concept treated the record as a logical unit of intelligence, with SmartFlow, Cognitive, Temporal, Relationship, Learning and Continuity kernels and optional AI. The December 2026 Titan Data Engine concept added PostgreSQL, temporal and semantic memory, predictive intelligence, collective procedural reuse and deterministic-first processing. Their synthesis initially expanded to nine capability domains and twelve subsystems; successive critiques compressed them into five components and five primitives. These are logical domains, not separate services.
+## Product promise
+Persistent, verifiable, executable, adaptive and compounding intelligence. Model-indifferent operation: preserve validated discoveries, not just conversation history. Distinguish observation, assertion, inference, hypothesis, evidence, knowledge, policy and outcome. Preserve failed approaches in context. Recognise unknowns and direct discovery where information has value.
+## Differentiation hypotheses
+Verified intelligence compilation; deterministic-first bounded escalation; portable permissioned packages; outcome-adjusted stewardship. Compare against static SQL/rules, caching, statistical models, durable execution (Temporal, Inngest, Restate), agent memory (Letta, Mem0, LangGraph), feature stores, graph databases and incremental computation. No uniqueness or superiority established.
+## Commercial options
+Private incubation; possible open core with permissive SDK/core and commercial advanced tooling, support and hosting. No Titan licence selected. Titan Zero first application, independent SDK and managed service later. Do not delay Titan Zero launch.
+## Principles
+Truth is not authority; authority is not confidence; volume is not intelligence; usage is not value; adaptation is not improvement; accumulation is not progress. Observe, verify, authorise, preserve, reuse and adapt. Preserve uncertainty rather than force closure.
