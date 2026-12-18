@@ -23,3 +23,9 @@ Five components: Fabric (preserve), Compiler (formalise and verify), Runtime (ap
 - [Product vision and decision history](docs/VISION.md)
 
 No implementation, benchmarks, licensing selection or production compatibility is claimed. Preserve this design until the owner resumes the project.
+
+## Future implementation reference
+- [Proposed contracts](docs/CONTRACTS.md)
+- [Experiment protocol](docs/EXPERIMENT.md)
+- [Architecture decisions](docs/DECISIONS.md)
+- [Resume checklist](docs/RESUME_CHECKLIST.md)
