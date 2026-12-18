@@ -1,3 +1,4 @@
 # Start here
 Owner priority: Titan Zero. This repository is a parked product concept, not an active development assignment. Do not create implementation tasks, deploy services, alter Titan Zero or migrate data without owner approval.
 Read README, VISION, ARCHITECTURE, INTELLIGENCE, SECURITY, STEWARDSHIP, DEPLOYMENT and ROADMAP. These documents supersede earlier expansive conceptual drafts. Proposed technologies and interfaces are not commitments. When resumed, inventory existing code and establish baseline measurements before implementation. Keep one authoritative implementation of shared engines. Record decisions and evidence; do not invent completion metrics.
+Before resuming, consult [decision register](docs/DECISIONS.md), [contracts](docs/CONTRACTS.md), [experiment protocol](docs/EXPERIMENT.md) and [resume checklist](docs/RESUME_CHECKLIST.md).
